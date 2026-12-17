@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jame Roy Rajan</title>
+<meta name="description" content="Jame Roy Ishidhor Rajan, Business Intelligence and Data Analyst in East Providence, Rhode Island.">
+<style>
+:root{--bg:#0d0a10;--bg2:#16111b;--card:rgba(255,255,255,.035);--line:rgba(212,196,230,.12);--text:#f6f2ee;--muted:#a69cb2;--accent:#d4ff3a;--accent2:#ff3d8b;--accent-ink:#141a00;--glow:rgba(212,255,58,.3);
+--display:"Inter Tight","Helvetica Neue",Arial,system-ui,sans-serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--mono:ui-monospace,"JetBrains Mono","SF Mono",Menlo,Consolas,monospace}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0d0a10;--bg2:#16111b;--card:rgba(255,255,255,.035);--line:rgba(212,196,230,.12);--text:#f6f2ee;--muted:#a69cb2;--accent:#d4ff3a;--accent2:#ff3d8b;--accent-ink:#141a00;--glow:rgba(212,255,58,.3)}}
+:root[data-theme="dark"]{--bg:#0d0a10;--bg2:#16111b;--card:rgba(255,255,255,.035);--line:rgba(212,196,230,.12);--text:#f6f2ee;--muted:#a69cb2;--accent:#d4ff3a;--accent2:#ff3d8b;--accent-ink:#141a00;--glow:rgba(212,255,58,.3)}
+:root[data-theme="light"]{--bg:#f7f3ec;--bg2:#efe8dd;--card:rgba(255,255,255,.7);--line:rgba(40,20,50,.1);--text:#16101a;--muted:#5b5164;--accent:#4a6600;--accent2:#c2185b;--accent-ink:#ffffff;--glow:rgba(74,102,0,.2)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.6;overflow-x:hidden;
+background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:72px 72px;background-attachment:fixed}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit}
+.mono{font-family:var(--mono)}
+.accent{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1240px,100% - 32px);margin-inline:auto}
+</style>
+</head>
+<body>
+
+<header>
+<a href="#main" style="position:absolute;left:-9999px;top:8px;background:var(--accent);color:var(--accent-ink);padding:8px 12px;border-radius:8px;z-index:200" onfocus="this.style.left='8px'" onblur="this.style.left='-9999px'">Skip to content</a>
+<div id="progress" aria-hidden="true" style="position:fixed;top:0;left:0;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--accent2),var(--accent));box-shadow:0 0 12px var(--glow);z-index:150"></div>
+<nav id="nav" aria-label="Primary" style="position:fixed;top:12px;left:50%;transform:translateX(-50%);width:min(1240px,100% - 24px);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border:1px solid var(--line);border-radius:999px;background:color-mix(in srgb,var(--bg) 72%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);z-index:120;transition:transform .5s cubic-bezier(.22,1,.36,1)">
+<a href="#top" data-cursor="Top" style="font-family:var(--mono);font-size:14px;text-decoration:none;letter-spacing:.08em">JRR<span style="color:var(--accent)">.</span>DATA</a>
+<ul id="navlinks" style="display:flex;gap:4px;list-style:none;font-family:var(--mono);font-size:13px">
+<li><a href="#about" style="text-decoration:none;padding:6px 10px;border-radius:999px">About</a></li>
+<li><a href="#experience" style="text-decoration:none;padding:6px 10px;border-radius:999px">Experience</a></li>
+<li><a href="#projects" style="text-decoration:none;padding:6px 10px;border-radius:999px">Projects</a></li>
+<li><a href="#skills" style="text-decoration:none;padding:6px 10px;border-radius:999px">Skills</a></li>
+<li><a href="#contact" style="text-decoration:none;padding:6px 10px;border-radius:999px">Contact</a></li>
+</ul>
+<button id="themeBtn" type="button" aria-label="Switch to light mode" data-cursor="Theme" style="width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--text);cursor:pointer;display:grid;place-items:center">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v3M12 20v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M1 12h3M20 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+</button>
+</nav>
+
+<section id="top" aria-label="Introduction" style="position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;padding:120px 0 40px">
+<canvas id="heroCanvas" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;opacity:.9"></canvas>
+<div aria-hidden="true" style="position:absolute;width:60vmax;height:60vmax;right:-20vmax;top:-10vmax;border-radius:50%;background:radial-gradient(circle,var(--glow),transparent 62%);filter:blur(20px);pointer-events:none"></div>
+<div aria-hidden="true" style="position:absolute;width:46vmax;height:46vmax;left:-18vmax;bottom:-22vmax;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--accent2) 28%,transparent),transparent 62%);filter:blur(24px);pointer-events:none"></div>
+<div style="position:relative;width:min(1240px,100% - 32px);margin-inline:auto">
+<p style="font-family:var(--mono);font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:18px"><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent);margin-right:10px;vertical-align:middle"></span>East Providence, Rhode Island &middot; Open to BI and data roles</p>
+<h1 id="heroName" aria-label="Jame Roy Ishidhor Rajan" style="font-family:var(--display);font-weight:800;font-size:clamp(48px,11vw,168px);line-height:.88;letter-spacing:-.045em">
+<span class="line" style="display:block">Jame Roy</span>
+<span class="line" style="display:block;color:transparent;-webkit-text-stroke:1.5px var(--text)">Rajan<span style="color:var(--accent);-webkit-text-stroke:0">.</span></span>
+</h1>
+<p style="margin-top:26px;font-family:var(--mono);font-size:clamp(17px,2.2vw,24px);min-height:1.6em"><span style="color:var(--muted)">&gt; </span><span id="role">Business Intelligence Analyst</span><span id="caret" aria-hidden="true" style="display:inline-block;width:.6ch;height:1.05em;background:var(--accent);vertical-align:-.15em;margin-left:4px"></span></p>
+<div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:34px">
+<a href="#projects" class="magnet" data-cursor="Open" style="display:inline-flex;align-items:center;gap:10px;padding:16px 26px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font-weight:600;text-decoration:none;box-shadow:0 10px 40px -10px var(--glow)">View my work <span aria-hidden="true">&rarr;</span></a>
+<a href="resume.pdf" id="resumeBtn" download="Jame_Roy_Rajan_Resume.pdf" class="magnet" data-cursor="Get PDF" style="display:inline-flex;align-items:center;gap:10px;padding:16px 26px;border-radius:999px;border:1px solid var(--line);color:var(--text);font-weight:600;text-decoration:none;background:var(--card);backdrop-filter:blur(8px)">Download resume <span aria-hidden="true">&darr;</span></a>
+</div>
+<dl id="stats" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1px;margin-top:56px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--line)">
+<div style="padding:20px 22px;background:var(--bg)"><dt style="font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)">Years of experience</dt><dd style="font-family:var(--mono);font-size:clamp(30px,4vw,44px);font-weight:600;color:var(--accent)"><span class="count" data-to="4">4</span></dd></div>
+<div style="padding:20px 22px;background:var(--bg)"><dt style="font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)">Production data accuracy</dt><dd style="font-family:var(--mono);font-size:clamp(30px,4vw,44px);font-weight:600;color:var(--accent)"><span class="count" data-to="99.9" data-dec="1">99.9</span>%</dd></div>
+<div style="padding:20px 22px;background:var(--bg)"><dt style="font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)">Records reconciled</dt><dd style="font-family:var(--mono);font-size:clamp(30px,4vw,44px);font-weight:600;color:var(--accent)"><span class="count" data-to="10000">10,000</span>+</dd></div>
+<div style="padding:20px 22px;background:var(--bg)"><dt style="font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)">Business units served</dt><dd style="font-family:var(--mono);font-size:clamp(30px,4vw,44px);font-weight:600;color:var(--accent)"><span class="count" data-to="3">3</span></dd></div>
+</dl>
+</div>
+</section>
+</header>
+
+<style>
+.marquee{border-block:1px solid var(--line);background:var(--bg2);overflow:hidden;padding:22px 0}
+.marquee-track{display:flex;width:max-content;animation:marq 32s linear infinite}
+.marquee-track span{font-family:var(--display);font-weight:700;font-size:clamp(26px,4vw,46px);letter-spacing:-.02em;padding-right:34px;white-space:nowrap}
+.marquee-track span i{font-style:normal;color:var(--accent);padding-left:34px}
+@keyframes marq{to{transform:translateX(-50%)}}
+</style>
+<main id="main">
+<div class="marquee" aria-label="Core skills: SQL, Python, Snowflake, Power BI, Tableau, Databricks, PySpark, Excel, JIRA">
+<div class="marquee-track" aria-hidden="true">
+<span>SQL<i>&bull;</i></span><span>Python<i>&bull;</i></span><span>Snowflake<i>&bull;</i></span><span>Power BI<i>&bull;</i></span><span>Tableau<i>&bull;</i></span><span>Databricks<i>&bull;</i></span><span>PySpark<i>&bull;</i></span><span>Excel<i>&bull;</i></span><span>JIRA<i>&bull;</i></span>
+<span>SQL<i>&bull;</i></span><span>Python<i>&bull;</i></span><span>Snowflake<i>&bull;</i></span><span>Power BI<i>&bull;</i></span><span>Tableau<i>&bull;</i></span><span>Databricks<i>&bull;</i></span><span>PySpark<i>&bull;</i></span><span>Excel<i>&bull;</i></span><span>JIRA<i>&bull;</i></span>
+</div>
+</div>
+
+<style>
+section.block{padding:clamp(80px,12vw,150px) 0}
+.sec-label{display:flex;align-items:center;gap:14px;font-family:var(--mono);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
+.sec-label b{color:var(--accent);font-weight:500}
+.sec-label .rule{flex:1;height:1px;background:var(--line);position:relative;overflow:hidden}
+.sec-label .rule::after{content:"";position:absolute;inset:0;background:var(--accent);transform-origin:0 50%;transform:scaleX(1);transition:transform 1.4s cubic-bezier(.22,1,.36,1)}
+.js .sec-label:not(.in) .rule::after{transform:scaleX(0)}
+h2.title{font-family:var(--display);font-weight:800;font-size:clamp(38px,6.5vw,88px);line-height:.95;letter-spacing:-.035em;margin-bottom:40px}
+.about-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
+.about-text{font-size:clamp(21px,2.5vw,32px);line-height:1.35;font-weight:500;letter-spacing:-.01em}
+.about-text .w{transition:opacity .4s ease-out,color .4s ease-out}
+.about-text mark{background:none;color:var(--accent)}
+.tilt-wrap{perspective:1000px}
+.tilt{border:1px solid var(--line);border-radius:24px;padding:26px;background:linear-gradient(160deg,var(--card),transparent);backdrop-filter:blur(12px);transform-style:preserve-3d;transition:transform .6s cubic-bezier(.22,1,.36,1),box-shadow .4s;box-shadow:0 30px 80px -40px var(--glow)}
+.avatar{aspect-ratio:1;border-radius:18px;display:grid;place-items:center;background:radial-gradient(circle at 30% 25%,var(--glow),transparent 55%),var(--bg2);border:1px solid var(--line);position:relative;overflow:hidden;transform:translateZ(40px)}
+.avatar svg{width:100%;height:100%}
+.meta{display:grid;gap:12px;margin-top:20px;transform:translateZ(25px)}
+.meta div{display:flex;justify-content:space-between;gap:12px;font-size:15px;border-top:1px solid var(--line);padding-top:12px}
+.meta dt{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+@media (max-width:860px){.about-grid{grid-template-columns:1fr}}
+</style>
+<section id="about" class="block" aria-labelledby="about-h">
+<div class="wrap">
+<div class="sec-label"><b>01</b> / About <span class="rule"></span></div>
+<h2 id="about-h" class="title">Numbers in,<br>decisions out.</h2>
+<div class="about-grid">
+<p class="about-text" id="aboutText">I build the reporting layer teams run their week on. Across <mark>3 business units</mark> I have reconciled <mark>10,000+ records</mark> and held production data to <mark>99.9% accuracy</mark>. My toolkit is <mark>SQL, Python and Snowflake</mark> underneath, with <mark>Power BI and Tableau</mark> on top. I hold an <mark>MS in Data Science from Bryant University</mark>, and outside work I ship apps like Clear Price and audit ML benchmarks for label errors.</p>
+<div class="tilt-wrap">
+<div class="tilt" id="tiltCard">
+<div class="avatar" role="img" aria-label="Abstract data portrait with the initials JR inside a ring of chart bars">
+<svg viewBox="0 0 200 200" aria-hidden="true">
+<g stroke="var(--accent)" stroke-linecap="round" opacity=".85">
+<line x1="100" y1="26" x2="100" y2="14" stroke-width="4"/><line x1="137" y1="36" x2="143" y2="22" stroke-width="4"/><line x1="164" y1="63" x2="178" y2="55" stroke-width="4"/><line x1="174" y1="100" x2="192" y2="100" stroke-width="4"/><line x1="164" y1="137" x2="176" y2="144" stroke-width="4"/><line x1="137" y1="164" x2="146" y2="182" stroke-width="4"/><line x1="100" y1="174" x2="100" y2="186" stroke-width="4"/><line x1="63" y1="164" x2="56" y2="178" stroke-width="4"/><line x1="36" y1="137" x2="18" y2="147" stroke-width="4"/><line x1="26" y1="100" x2="12" y2="100" stroke-width="4"/><line x1="36" y1="63" x2="22" y2="55" stroke-width="4"/><line x1="63" y1="36" x2="55" y2="20" stroke-width="4"/>
+</g>
+<circle cx="100" cy="100" r="66" fill="none" stroke="var(--line)" stroke-width="1.5"/>
+<text x="100" y="116" text-anchor="middle" font-family="Inter Tight,Arial,sans-serif" font-weight="800" font-size="52" fill="var(--text)" letter-spacing="-2">JR</text>
+</svg>
+</div>
+<dl class="meta">
+<div><dt>Based in</dt><dd>East Providence, RI</dd></div>
+<div><dt>Now</dt><dd>BI Analyst, 9th Networks Inc.</dd></div>
+<div><dt>Degree</dt><dd>MS Data Science, Bryant</dd></div>
+</dl>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+.timeline{position:relative;padding:10px 0}
+.timeline .spine{position:absolute;left:50%;top:0;bottom:0;width:2px;transform:translateX(-50%);background:var(--line)}
+.timeline .spine i{position:absolute;inset:0;background:linear-gradient(var(--accent),var(--accent2) 70%,transparent);transform-origin:50% 0;transform:scaleY(1);box-shadow:0 0 14px var(--glow)}
+.role{position:relative;width:calc(50% - 44px);margin-bottom:48px;border:1px solid var(--line);border-radius:20px;padding:26px;background:var(--card);backdrop-filter:blur(10px);transition:transform .9s cubic-bezier(.22,1,.36,1),opacity .9s ease-out,border-color .3s}
+.role:hover{border-color:color-mix(in srgb,var(--accent) 50%,var(--line))}
+.role:nth-child(odd){margin-left:auto}
+.role::before{content:"";position:absolute;top:30px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--accent);box-shadow:0 0 12px var(--glow)}
+.role:nth-child(odd)::before{left:-52px}
+.role:nth-child(even)::before{right:-52px}
+.js .role:not(.in){opacity:0}
+.js .role:nth-child(odd):not(.in){transform:translateX(60px)}
+.js .role:nth-child(even):not(.in){transform:translateX(-60px)}
+.role time{font-family:var(--mono);font-size:13px;color:var(--accent);letter-spacing:.06em}
+.role h3{font-family:var(--display);font-size:clamp(21px,2.3vw,27px);line-height:1.15;margin:8px 0 2px;letter-spacing:-.015em}
+.role .org{color:var(--muted);font-size:15px;margin-bottom:14px}
+.role ul{list-style:none;display:grid;gap:10px}
+.role li{padding-left:18px;position:relative;font-size:15.5px}
+.role li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:2px;background:var(--accent)}
+.role li b{font-family:var(--mono);color:var(--accent);font-weight:600}
+@media (max-width:860px){.timeline .spine{left:8px}.role,.role:nth-child(odd){width:auto;margin-left:36px}.role::before,.role:nth-child(odd)::before,.role:nth-child(even)::before{left:-35px;right:auto}.js .role:not(.in){transform:translateY(30px)!important}}
+</style>
+<section id="experience" class="block" aria-labelledby="exp-h" style="background:linear-gradient(transparent,var(--bg2) 30%,var(--bg2) 70%,transparent)">
+<div class="wrap">
+<div class="sec-label"><b>02</b> / Experience <span class="rule"></span></div>
+<h2 id="exp-h" class="title">Four roles,<br>one throughline: clean data.</h2>
+<div class="timeline" id="timeline">
+<div class="spine" aria-hidden="true"><i id="spineFill"></i></div>
+<article class="role">
+<time>Oct 2025 &ndash; Present</time>
+<h3>Business Intelligence Analyst</h3>
+<p class="org">9th Networks Inc.</p>
+<ul>
+<li>Builds SQL and Python pipelines into governed Snowflake datasets, holding <b>99.9%</b> production data accuracy through automated validation.</li>
+<li>Scheduled rerun-safe ETL and ELT loads that removed <b>25 hours</b> of manual prep per reporting cycle.</li>
+<li>Power BI dashboards on a Snowflake semantic layer cut manual reporting effort by <b>30%</b>.</li>
+</ul>
+</article>
+<article class="role">
+<time>Aug 2023 &ndash; Jun 2024</time>
+<h3>Research and Graduate Assistant</h3>
+<p class="org">Bryant University</p>
+<ul>
+<li>Built NLP pipelines comparing <b>3</b> transformer models (BERT, RoBERTa, DistilBERT) and their ensembles for depression detection on clinical interviews.</li>
+<li>Unified <b>3</b> studies into one data foundation with Python and Qualtrics, across <b>200+</b> participant records.</li>
+<li>Reusable validation templates saved <b>25 hours</b> per cycle.</li>
+</ul>
+</article>
+<article class="role">
+<time>Aug 2021 &ndash; Nov 2022</time>
+<h3>Business Intelligence Analyst</h3>
+<p class="org">Tata Consultancy Services</p>
+<ul>
+<li>Delivered finance leadership reporting at <b>99.9%</b> accuracy across <b>10,000+</b> records with SQL and Python reconciliation.</li>
+<li>Passed an internal audit with <b>0</b> findings by keeping lineage notes and exception reports on sensitive financial data.</li>
+</ul>
+</article>
+<article class="role">
+<time>Oct 2019 &ndash; Mar 2021</time>
+<h3>Technical Recruiter, Data Operations</h3>
+<p class="org">247Headhunting</p>
+<ul>
+<li>Built Excel tracking and KPI reporting across <b>3</b> hiring areas: IT, healthcare and finance.</li>
+<li>Improved candidate matching efficiency by <b>25%</b>.</li>
+</ul>
+</article>
+</div>
+</div>
+</section>
+
+<style>
+.proj-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.proj{position:relative;border:1px solid var(--line);border-radius:24px;overflow:hidden;background:var(--card);cursor:pointer;text-align:left;color:inherit;font:inherit;transition:transform .6s cubic-bezier(.22,1,.36,1),box-shadow .6s cubic-bezier(.22,1,.36,1),border-color .3s}
+.proj:hover,.proj:focus-visible{transform:translateY(-8px);box-shadow:0 40px 80px -40px var(--glow);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.proj .vis{aspect-ratio:16/9;position:relative;overflow:hidden;background:var(--bg2);border-bottom:1px solid var(--line)}
+.proj .vis svg{position:absolute;inset:0;width:100%;height:100%;transition:transform 1s cubic-bezier(.22,1,.36,1)}
+.proj:hover .vis svg{transform:scale(1.08)}
+.proj .vis::after{content:"";position:absolute;inset:0;background:linear-gradient(140deg,transparent 30%,var(--glow));opacity:0;transition:opacity .6s ease-out}
+.proj:hover .vis::after{opacity:1}
+.proj .body{padding:24px 26px 26px}
+.proj h3{font-family:var(--display);font-size:clamp(22px,2.4vw,30px);letter-spacing:-.02em;line-height:1.1}
+.proj p{color:var(--muted);margin:10px 0 16px;font-size:15.5px}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pills span{font-family:var(--mono);font-size:12px;padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:var(--bg)}
+.proj .kpi{position:absolute;top:16px;right:16px;font-family:var(--mono);font-size:13px;padding:6px 12px;border-radius:999px;background:color-mix(in srgb,var(--bg) 75%,transparent);border:1px solid var(--line);backdrop-filter:blur(6px);z-index:2}
+.proj .kpi b{color:var(--accent)}
+@media (max-width:860px){.proj-grid{grid-template-columns:1fr}}
+dialog{margin:auto;width:min(720px,100% - 32px);border:1px solid var(--line);border-radius:24px;background:var(--bg);color:var(--text);padding:0;box-shadow:0 40px 120px -30px var(--glow)}
+dialog::backdrop{background:rgba(2,6,14,.7);backdrop-filter:blur(6px)}
+dialog[open]{animation:pop .5s cubic-bezier(.22,1,.36,1)}
+@keyframes pop{from{opacity:0;transform:translateY(24px) scale(.97)}}
+.dlg-in{padding:32px}
+.dlg-in h3{font-family:var(--display);font-size:34px;letter-spacing:-.02em;line-height:1.05;margin-bottom:12px}
+.dlg-in ul{margin:16px 0 22px 18px;display:grid;gap:8px}
+.dlg-close{float:right;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--text);font-size:20px;cursor:pointer}
+</style>
+<section id="projects" class="block" aria-labelledby="proj-h">
+<div class="wrap">
+<div class="sec-label"><b>03</b> / Projects <span class="rule"></span></div>
+<h2 id="proj-h" class="title">Things I built<br>and measured.</h2>
+<div class="proj-grid">
+
+<button class="proj" type="button" data-modal="m-clear" data-cursor="Open" aria-haspopup="dialog">
+<span class="kpi">Works <b>offline</b></span>
+<div class="vis" aria-hidden="true"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="var(--accent)" stop-opacity=".9"/><stop offset="1" stop-color="var(--accent)" stop-opacity=".1"/></linearGradient></defs><rect x="40" y="40" width="240" height="22" rx="11" fill="url(#g1)"/><rect x="40" y="74" width="180" height="22" rx="11" fill="url(#g1)" opacity=".7"/><rect x="40" y="108" width="120" height="22" rx="11" fill="url(#g1)" opacity=".5"/><text x="292" y="146" text-anchor="end" font-family="monospace" font-size="20" fill="var(--text)">-40% -15% -10%</text></svg></div>
+<div class="body"><h3>Clear Price</h3><p>A live discount calculator that stacks discounts, converts between currencies and keeps working with no connection.</p><div class="pills"><span>JavaScript</span><span>HTML</span><span>CSS</span><span>PWA</span></div></div>
+</button>
+
+<button class="proj" type="button" data-modal="m-sleep" data-cursor="Open" aria-haspopup="dialog">
+<span class="kpi"><b>72%</b> accuracy</span>
+<div class="vis" aria-hidden="true"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice"><path d="M0 120 C40 60 70 150 110 100 S170 40 210 95 260 150 320 70" fill="none" stroke="var(--accent)" stroke-width="3"/><path d="M0 140 C50 110 90 160 140 125 S220 90 320 120" fill="none" stroke="var(--muted)" stroke-width="2" opacity=".6"/><circle cx="210" cy="95" r="6" fill="var(--accent)"/></svg></div>
+<div class="body"><h3>Sleep Depression Risk Prediction</h3><p>A machine learning pipeline that predicts depression risk from sleep signals, reaching 72% accuracy with XGBoost.</p><div class="pills"><span>Python</span><span>XGBoost</span><span>scikit-learn</span><span>pandas</span></div></div>
+</button>
+
+<button class="proj" type="button" data-modal="m-health" data-cursor="Open" aria-haspopup="dialog">
+<span class="kpi"><b>1</b> score a day</span>
+<div class="vis" aria-hidden="true"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice"><circle cx="160" cy="90" r="58" fill="none" stroke="var(--line)" stroke-width="12"/><circle cx="160" cy="90" r="58" fill="none" stroke="var(--accent)" stroke-width="12" stroke-linecap="round" stroke-dasharray="364" stroke-dashoffset="80" transform="rotate(-90 160 90)"/><text x="160" y="100" text-anchor="middle" font-family="monospace" font-size="30" fill="var(--text)">78</text></svg></div>
+<div class="body"><h3>Personal Health Tracking Scoring Pipeline</h3><p>A daily health score built the way wearable recovery scores work, from raw daily inputs to one number.</p><div class="pills"><span>Python</span><span>pandas</span><span>SQL</span></div></div>
+</button>
+
+<button class="proj" type="button" data-modal="m-eval" data-cursor="Open" aria-haspopup="dialog">
+<span class="kpi"><b>378</b> items audited</span>
+<div class="vis" aria-hidden="true"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice"><g fill="var(--muted)" opacity=".35"><rect x="40" y="30" width="14" height="14" rx="3"/><rect x="62" y="30" width="14" height="14" rx="3"/><rect x="84" y="30" width="14" height="14" rx="3"/><rect x="106" y="30" width="14" height="14" rx="3"/><rect x="128" y="30" width="14" height="14" rx="3"/><rect x="40" y="52" width="14" height="14" rx="3"/><rect x="62" y="52" width="14" height="14" rx="3"/><rect x="106" y="52" width="14" height="14" rx="3"/><rect x="128" y="52" width="14" height="14" rx="3"/><rect x="40" y="74" width="14" height="14" rx="3"/><rect x="84" y="74" width="14" height="14" rx="3"/><rect x="106" y="74" width="14" height="14" rx="3"/><rect x="128" y="74" width="14" height="14" rx="3"/></g><g fill="var(--accent)"><rect x="84" y="52" width="14" height="14" rx="3"/><rect x="62" y="74" width="14" height="14" rx="3"/></g><path d="M91 66 L69 74" stroke="var(--accent)" stroke-width="2"/><text x="190" y="70" font-family="monospace" font-size="18" fill="var(--text)">dup pair</text><text x="190" y="96" font-family="monospace" font-size="18" fill="var(--accent)">suspect label</text></svg></div>
+<div class="body"><h3>Eval Integrity Auditor</h3><p>A tool that audited 378 benchmark items and flagged duplicate pairs and suspect labels before they skewed a score.</p><div class="pills"><span>Python</span><span>pandas</span></div></div>
+</button>
+
+</div>
+</div>
+<dialog id="m-clear" aria-labelledby="m-clear-h"><div class="dlg-in"><button class="dlg-close" type="button" aria-label="Close">&times;</button><p class="mono accent">Web app</p><h3 id="m-clear-h">Clear Price</h3><p>Shoppers see "40% off, plus an extra 15%" and guess the final price. Clear Price does the math as you type.</p><ul><li>Stacks several discounts in order, so 40% then 15% shows as 49% off and not 55%.</li><li>Converts the final price between currencies.</li><li>Runs offline once loaded, so it works in a store with no signal.</li></ul><div class="pills"><span>JavaScript</span><span>HTML</span><span>CSS</span><span>PWA</span></div></div></dialog>
+<dialog id="m-sleep" aria-labelledby="m-sleep-h"><div class="dlg-in"><button class="dlg-close" type="button" aria-label="Close">&times;</button><p class="mono accent">Machine learning</p><h3 id="m-sleep-h">Sleep Depression Risk Prediction</h3><p>An end-to-end pipeline that turns sleep signals into a depression risk prediction.</p><ul><li>Data cleaning, feature engineering and cross validated evaluation.</li><li>XGBoost reached 72% accuracy.</li></ul><div class="pills"><span>Python</span><span>XGBoost</span><span>scikit-learn</span><span>pandas</span></div></div></dialog>
+<dialog id="m-health" aria-labelledby="m-health-h"><div class="dlg-in"><button class="dlg-close" type="button" aria-label="Close">&times;</button><p class="mono accent">Data pipeline</p><h3 id="m-health-h">Personal Health Tracking Scoring Pipeline</h3><p>A daily scoring system modeled on the recovery scores that wearables show each morning.</p><ul><li>Takes the day's raw inputs and produces one comparable daily score.</li><li>Built as a repeatable pipeline so each day scores the same way.</li></ul><div class="pills"><span>Python</span><span>pandas</span><span>SQL</span></div></div></dialog>
+<dialog id="m-eval" aria-labelledby="m-eval-h"><div class="dlg-in"><button class="dlg-close" type="button" aria-label="Close">&times;</button><p class="mono accent">Data quality</p><h3 id="m-eval-h">Eval Integrity Auditor</h3><p>Benchmark scores are only as good as the items behind them. This tool checks the items.</p><ul><li>Audited 378 benchmark items.</li><li>Found duplicate item pairs and flagged suspect labels for review.</li></ul><div class="pills"><span>Python</span><span>pandas</span></div></div></dialog>
+</section>
+
+<style>
+.skill-groups{display:grid;gap:34px}
+.sg h3{font-family:var(--mono);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;font-weight:500}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.tile{perspective:800px;height:104px}
+.tile .in{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.22,1,.36,1)}
+.tile:hover .in,.tile:focus-within .in,.tile:focus .in{transform:rotateY(180deg)}
+.tile .f,.tile .b{position:absolute;inset:0;border-radius:16px;border:1px solid var(--line);display:flex;flex-direction:column;justify-content:center;padding:14px 16px;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.tile .f{background:var(--card);font-family:var(--display);font-weight:700;font-size:20px}
+.tile .f small{font-family:var(--mono);font-size:11px;color:var(--muted);font-weight:400;margin-top:4px}
+.tile .b{background:var(--accent);color:var(--accent-ink);transform:rotateY(180deg);font-size:13.5px;line-height:1.35}
+.tile .b strong{font-family:var(--mono);font-size:24px;display:block}
+.chart{border:1px solid var(--line);border-radius:24px;padding:28px;background:var(--card)}
+.chart h3{font-family:var(--display);font-size:24px;letter-spacing:-.015em}
+.chart > p{color:var(--muted);font-size:15px;margin:4px 0 24px}
+.bar{display:grid;grid-template-columns:minmax(110px,180px) 1fr 52px;gap:14px;align-items:center;margin-bottom:16px;font-size:14.5px}
+.bar .track{height:14px;border-radius:999px;background:var(--bg2);overflow:hidden}
+.bar .fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--accent2),var(--accent));transform-origin:0 50%;transition:transform 1.4s cubic-bezier(.22,1,.36,1)}
+.js .chart:not(.in) .fill{transform:scaleX(0)!important}
+.bar .v{font-family:var(--mono);color:var(--accent);text-align:right}
+.skills-layout{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:start}
+@media (max-width:960px){.skills-layout{grid-template-columns:1fr}}
+</style>
+<section id="skills" class="block" aria-labelledby="skills-h" style="background:linear-gradient(transparent,var(--bg2) 30%,var(--bg2) 70%,transparent)">
+<div class="wrap">
+<div class="sec-label"><b>04</b> / Skills <span class="rule"></span></div>
+<h2 id="skills-h" class="title">The stack behind<br>the numbers.</h2>
+<div class="skills-layout">
+<div class="skill-groups">
+<div class="sg"><h3>Data and Analytics</h3><div class="tiles">
+<div class="tile" tabindex="0"><div class="in"><div class="f">SQL<small>query</small></div><div class="b"><strong>10,000+</strong>records reconciled</div></div></div>
+<div class="tile" tabindex="0"><div class="in"><div class="f">Python<small>pipelines</small></div><div class="b"><strong>4 / 4</strong>projects on this page</div></div></div>
+<div class="tile" tabindex="0"><div class="in"><div class="f">Snowflake<small>warehouse</small></div><div class="b"><strong>99.9%</strong>governed dataset accuracy</div></div></div>
+<div class="tile" tabindex="0"><div class="in"><div class="f">Databricks<small>lakehouse</small></div><div class="b"><strong>2026</strong>Fundamentals accredited</div></div></div>
+<div class="tile" tabindex="0"><div class="in"><div class="f">PySpark<small>distributed</small></div><div class="b"><strong>Spark</strong>at lakehouse scale</div></div></div>
+<div class="tile" tabindex="0"><div class="in"><div class="f">scikit-learn<small>ML</small></div><div class="b"><strong>72%</strong>sleep risk model accuracy</div></div></div>
+<div class="tile" tabindex="0"><div class="in"><div class="f">XGBoost<small>ML</small></div><div class="b"><strong>72%</strong>sleep risk model accuracy</div></div></div>
+</div></div>
+<div class="sg"><h3>Visualization</h3><div class="tiles">
+<div class="tile" tabindex="0"><div class="in"><div class="f">Power BI<small>dashboards</small></div><div class="b"><strong>30%</strong>less manual reporting</div></div></div>
+<div class="tile" tabindex="0"><div class="in"><div class="f">Tableau<small>dashboards</small></div><div class="b"><strong>BI</strong>stakeholder reporting</div></div></div>
+<div class="tile" tabindex="0"><div class="in"><div class="f">Excel<small>models</small></div><div class="b"><strong>25%</strong>faster candidate matching</div></div></div>
+</div></div>
+<div class="sg"><h3>Tools and Platforms</h3><div class="tiles">
+<div class="tile" tabindex="0"><div class="in"><div class="f">Qualtrics<small>surveys</small></div><div class="b"><strong>200+</strong>participant records</div></div></div>
+<div class="tile" tabindex="0"><div class="in"><div class="f">JIRA<small>delivery</small></div><div class="b"><strong>Agile</strong>sprint delivery</div></div></div>
+<div class="tile" tabindex="0"><div class="in"><div class="f">Git<small>versioning</small></div><div class="b"><strong>jameroy21</strong>on GitHub</div></div></div>
+</div></div>
+</div>
+<div class="chart" id="chart">
+<h3>Months in each role</h3>
+<p>56 months across 4 roles, Oct 2019 to Dec 2026.</p>
+<div class="bar"><span>247Headhunting</span><div class="track"><div class="fill" style="transform:scaleX(1)"></div></div><span class="v">17</span></div>
+<div class="bar"><span>Tata Consultancy Services</span><div class="track"><div class="fill" style="transform:scaleX(.882)"></div></div><span class="v">15</span></div>
+<div class="bar"><span>Bryant University</span><div class="track"><div class="fill" style="transform:scaleX(.588)"></div></div><span class="v">10</span></div>
+<div class="bar"><span>9th Networks Inc.</span><div class="track"><div class="fill" style="transform:scaleX(.824)"></div></div><span class="v">14</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+.edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.edu{border:1px solid var(--line);border-radius:24px;padding:30px;background:var(--card);transition:transform .6s cubic-bezier(.22,1,.36,1),border-color .3s}
+.edu:hover{transform:translateY(-6px);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.edu .yr{font-family:var(--mono);color:var(--accent);font-size:13px}
+.edu h3{font-family:var(--display);font-size:clamp(22px,2.6vw,30px);letter-spacing:-.02em;line-height:1.1;margin:10px 0 6px}
+.edu p{color:var(--muted)}
+.edu .gpa{margin-top:18px;font-family:var(--mono);font-size:34px}
+.badge{position:relative;overflow:hidden;display:flex;align-items:center;gap:18px;margin-top:22px;border:1px solid color-mix(in srgb,var(--accent) 45%,var(--line));border-radius:20px;padding:20px 24px;background:linear-gradient(120deg,var(--card),color-mix(in srgb,var(--accent) 10%,transparent))}
+.badge::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);animation:shine 4.5s cubic-bezier(.22,1,.36,1) infinite}
+@keyframes shine{0%,60%{left:-60%}100%{left:130%}}
+.badge .hex{width:56px;height:56px;flex:none}
+.badge h3{font-family:var(--display);font-size:20px}
+.badge p{color:var(--muted);font-size:14px;font-family:var(--mono)}
+@media (max-width:760px){.edu-grid{grid-template-columns:1fr}}
+</style>
+<section id="education" class="block" aria-labelledby="edu-h">
+<div class="wrap">
+<div class="sec-label"><b>05</b> / Education <span class="rule"></span></div>
+<h2 id="edu-h" class="title">Trained in<br>two disciplines.</h2>
+<div class="edu-grid">
+<article class="edu"><span class="yr">Dec 2024</span><h3>Master of Science in Data Science</h3><p>Bryant University</p><p class="gpa">3.33 <span style="font-size:14px;color:var(--muted)">GPA</span></p></article>
+<article class="edu"><span class="yr">2019</span><h3>Bachelor of Engineering in Mechanical Engineering</h3><p>DMI College of Engineering</p><p class="gpa" style="font-size:16px;color:var(--muted)">Engineering math and systems thinking, now applied to data.</p></article>
+</div>
+<div class="badge">
+<svg class="hex" viewBox="0 0 60 60" aria-hidden="true"><polygon points="30,3 54,16 54,44 30,57 6,44 6,16" fill="none" stroke="var(--accent)" stroke-width="2.5"/><path d="M20 31 l7 7 l14 -16" fill="none" stroke="var(--accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<div><h3>Databricks Fundamentals Accreditation</h3><p>Databricks &middot; 2026</p></div>
+</div>
+</div>
+</section>
+
+<style>
+.contact-head{font-family:var(--display);font-weight:800;font-size:clamp(64px,15vw,220px);line-height:.85;letter-spacing:-.05em}
+.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(28px,5vw,72px);margin-top:48px;align-items:start}
+.circle-btn{width:clamp(130px,16vw,180px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;text-align:center;background:var(--accent);color:var(--accent-ink);font-weight:700;text-decoration:none;box-shadow:0 20px 60px -20px var(--glow);line-height:1.2}
+.links{list-style:none;margin-top:34px;display:grid;gap:4px}
+.links a{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:16px;transition:color .3s,padding .4s cubic-bezier(.22,1,.36,1)}
+.links a:hover{color:var(--accent);padding-left:8px}
+.links a span:first-child{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);align-self:center}
+form{border:1px solid var(--line);border-radius:24px;padding:28px;background:var(--card);position:relative;overflow:hidden}
+.field{position:relative;margin-bottom:20px}
+.field input,.field textarea{width:100%;padding:22px 14px 10px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit;font-size:16px;resize:vertical;transition:border-color .3s}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--accent)}
+.field label{position:absolute;left:15px;top:16px;color:var(--muted);font-size:16px;pointer-events:none;transition:transform .3s cubic-bezier(.22,1,.36,1),font-size .3s,color .3s;transform-origin:0 0}
+.field input:focus + label,.field input:not(:placeholder-shown) + label,.field textarea:focus + label,.field textarea:not(:placeholder-shown) + label{transform:translateY(-10px);font-size:12px;color:var(--accent);font-family:var(--mono)}
+.send{width:100%;padding:16px;border-radius:999px;border:0;background:var(--accent);color:var(--accent-ink);font:inherit;font-weight:700;cursor:pointer}
+.form-note{margin-top:12px;font-size:13px;color:var(--muted)}
+.success{position:absolute;inset:0;display:grid;place-items:center;text-align:center;background:var(--bg);opacity:0;pointer-events:none;transition:opacity .5s ease-out}
+.success.show{opacity:1;pointer-events:auto}
+.success svg path{stroke-dasharray:60;stroke-dashoffset:60;transition:stroke-dashoffset .8s .2s cubic-bezier(.22,1,.36,1)}
+.success.show svg path{stroke-dashoffset:0}
+@media (max-width:860px){.contact-grid{grid-template-columns:1fr}}
+footer{border-top:1px solid var(--line);padding:28px 0 40px}
+.foot{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;font-family:var(--mono);font-size:13px;color:var(--muted)}
+.foot button{border:1px solid var(--line);background:transparent;color:var(--text);border-radius:999px;padding:10px 16px;font:inherit;cursor:pointer}
+</style>
+<section id="contact" class="block" aria-labelledby="contact-h">
+<div class="wrap">
+<div class="sec-label"><b>06</b> / Contact <span class="rule"></span></div>
+<h2 id="contact-h" class="contact-head">Let&rsquo;s<br><span class="accent">talk.</span></h2>
+<div class="contact-grid">
+<div>
+<a class="circle-btn magnet" href="mailto:jrroy.nh@gmail.com" data-cursor="Email">Say<br>hello &rarr;</a>
+<ul class="links">
+<li><a href="mailto:jrroy.nh@gmail.com" data-cursor="Email"><span>Email</span><span>jrroy.nh@gmail.com</span></a></li>
+<li><a href="https://www.linkedin.com/in/jame-roy-datascience" target="_blank" rel="noopener" data-cursor="Visit"><span>LinkedIn</span><span>in/jame-roy-datascience</span></a></li>
+<li><a href="https://github.com/jameroy21" target="_blank" rel="noopener" data-cursor="Visit"><span>GitHub</span><span>github.com/jameroy21</span></a></li>
+</ul>
+</div>
+<form id="cform" novalidate>
+<div class="field"><input id="f-name" name="name" type="text" placeholder=" " required autocomplete="name"><label for="f-name">Your name</label></div>
+<div class="field"><input id="f-email" name="email" type="email" placeholder=" " required autocomplete="email"><label for="f-email">Your email</label></div>
+<div class="field"><textarea id="f-msg" name="message" rows="4" placeholder=" " required></textarea><label for="f-msg">What are you hiring for?</label></div>
+<button class="send" type="submit" data-cursor="Send">Send message</button>
+<p class="form-note">Sending opens your email app with the message filled in.</p>
+<div class="success" id="success" role="status" aria-live="polite"><div><svg width="76" height="76" viewBox="0 0 76 76" aria-hidden="true"><circle cx="38" cy="38" r="34" fill="none" stroke="var(--accent)" stroke-width="2.5"/><path d="M24 39 l10 10 l19 -22" fill="none" stroke="var(--accent)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><p style="margin-top:14px;font-family:var(--display);font-size:24px;font-weight:700">Message ready.</p><p style="color:var(--muted);font-size:14px">Your email app has it. Hit send there.</p></div></div>
+</form>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap foot">
+<span>&copy; 2026 Jame Roy Ishidhor Rajan</span>
+<span>East Providence, RI &middot; <time id="clock">local time</time></span>
+<button type="button" id="toTop" data-cursor="Top">Back to top &uarr;</button>
+</div>
+</footer>
+
+<div id="cursor" aria-hidden="true" style="display:none"></div>
+
+<style>
+#cursor{position:fixed;left:0;top:0;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:var(--accent);pointer-events:none;z-index:300;display:grid;place-items:center;font-family:var(--mono);font-size:11px;color:var(--accent-ink);font-weight:600;white-space:nowrap;transition:width .35s cubic-bezier(.22,1,.36,1),height .35s cubic-bezier(.22,1,.36,1),margin .35s cubic-bezier(.22,1,.36,1),background .3s;mix-blend-mode:normal}
+#cursor span{opacity:0;transition:opacity .2s}
+#cursor.big{width:78px;height:78px;margin:-39px 0 0 -39px}
+#cursor.big span{opacity:1}
+.has-cursor,.has-cursor a,.has-cursor button,.has-cursor .proj{cursor:none}
+#preloader{position:fixed;inset:0;z-index:400;background:#0d0a10;color:#f6f2ee;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(20px,4vw,48px);transition:transform 1s cubic-bezier(.76,0,.24,1)}
+#preloader.out{transform:translateY(-100%)}
+#preloader .pname{font-family:var(--display);font-weight:800;font-size:clamp(32px,6vw,80px);letter-spacing:-.04em;line-height:1}
+#preloader .pname span{display:inline-block;opacity:0;transform:translateY(60%);transition:opacity .6s ease-out,transform .7s cubic-bezier(.22,1,.36,1)}
+#preloader .pname span.in{opacity:1;transform:none}
+#preloader .pct{font-family:var(--mono);font-size:clamp(48px,10vw,140px);color:#d4ff3a;align-self:flex-end;line-height:1}
+.hero-letter{display:inline-block;transition:opacity .8s ease-out,transform 1s cubic-bezier(.22,1,.36,1)}
+.js .hero-letter:not(.in){opacity:0;transform:translateY(40%) rotate(4deg)}
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+@media (max-width:720px){#navlinks{display:none!important}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}
+</style>
+
+<script>
+(function(){
+var doc=document.documentElement;
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var fine=window.matchMedia('(pointer: fine)').matches&&window.innerWidth>820;
+doc.classList.add('js');
+
+/* theme */
+var saved=null;try{saved=localStorage.getItem('jrr-theme')}catch(e){}
+if(saved)doc.setAttribute('data-theme',saved);
+var themeBtn=document.getElementById('themeBtn');
+function curTheme(){return doc.getAttribute('data-theme')||'dark'}
+function setLabel(){themeBtn.setAttribute('aria-label',curTheme()==='dark'?'Switch to light mode':'Switch to dark mode')}
+setLabel();
+themeBtn.addEventListener('click',function(e){
+  var next=curTheme()==='dark'?'light':'dark';
+  var apply=function(){doc.setAttribute('data-theme',next);try{localStorage.setItem('jrr-theme',next)}catch(e){};setLabel()};
+  if(!document.startViewTransition||reduce){apply();return}
+  var x=e.clientX||innerWidth-40,y=e.clientY||40,r=Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y));
+  var t=document.startViewTransition(apply);
+  t.ready.then(function(){doc.animate({clipPath:['circle(0px at '+x+'px '+y+'px)','circle('+r+'px at '+x+'px '+y+'px)']},{duration:700,easing:'cubic-bezier(.22,1,.36,1)',pseudoElement:'::view-transition-new(root)'})});
+});
+
+/* hero letters */
+var lines=document.querySelectorAll('#heroName .line');
+var letters=[];
+lines.forEach(function(line){
+  var nodes=Array.prototype.slice.call(line.childNodes);
+  nodes.forEach(function(n){
+    if(n.nodeType===3){
+      var frag=document.createDocumentFragment();
+      n.textContent.split('').forEach(function(ch){var s=document.createElement('span');s.className='hero-letter';s.setAttribute('aria-hidden','true');s.textContent=ch===' '?'\u00a0':ch;frag.appendChild(s);letters.push(s)});
+      line.replaceChild(frag,n);
+    }
+  });
+});
+function revealHero(){letters.forEach(function(s,i){setTimeout(function(){s.classList.add('in')},reduce?0:i*45)});countUp();}
+
+/* preloader */
+if(!reduce&&!sessionStorage.getItem('jrr-loaded')){
+  var pl=document.createElement('div');pl.id='preloader';pl.setAttribute('aria-hidden','true');
+  pl.innerHTML='<div class="pname">'+'Jame Roy Rajan'.split('').map(function(c){return '<span>'+(c===' '?'&nbsp;':c)+'</span>'}).join('')+'</div><div class="pct">0%</div>';
+  document.body.appendChild(pl);
+  var pspans=pl.querySelectorAll('.pname span'),pct=pl.querySelector('.pct');
+  pspans.forEach(function(s,i){setTimeout(function(){s.classList.add('in')},80+i*55)});
+  var t0=performance.now(),dur=1600;
+  (function tick(now){var p=Math.min(1,(now-t0)/dur);var e=1-Math.pow(1-p,3);pct.textContent=Math.round(e*100)+'%';
+    if(p<1)requestAnimationFrame(tick);else{setTimeout(function(){pl.classList.add('out');setTimeout(revealHero,250);setTimeout(function(){pl.remove()},1100)},200)}})(t0);
+  try{sessionStorage.setItem('jrr-loaded','1')}catch(e){}
+}else{requestAnimationFrame(revealHero)}
+
+/* role typewriter */
+var roles=['Business Intelligence Analyst','Data Analyst','Analytics Engineer'],ri=0,roleEl=document.getElementById('role'),caret=document.getElementById('caret');
+if(!reduce){
+  caret.animate([{opacity:1},{opacity:0}],{duration:600,iterations:Infinity,direction:'alternate'});
+  (function cycle(){
+    var word=roles[ri],i=word.length;
+    setTimeout(function del(){if(i>0){i--;roleEl.textContent=word.slice(0,i);setTimeout(del,35)}else{ri=(ri+1)%roles.length;var w=roles[ri],j=0;(function typ(){if(j<=w.length){roleEl.textContent=w.slice(0,j);j++;setTimeout(typ,60)}else cycle()})()}},2200);
+  })();
+}else{setInterval(function(){ri=(ri+1)%roles.length;roleEl.textContent=roles[ri]},3000)}
+
+/* counters */
+function fmt(v,dec){return dec?v.toFixed(dec):Math.round(v).toLocaleString('en-US')}
+function countUp(){document.querySelectorAll('.count').forEach(function(el){var to=parseFloat(el.dataset.to),dec=parseInt(el.dataset.dec||0,10);if(reduce){el.textContent=fmt(to,dec);return}var t0=performance.now(),d=1800;(function f(n){var p=Math.min(1,(n-t0)/d),e=1-Math.pow(1-p,4);el.textContent=fmt(to*e,dec);if(p<1)requestAnimationFrame(f)})(t0)})}
+
+/* hero canvas: particle network + wireframe icosahedron */
+var cv=document.getElementById('heroCanvas'),ctx=cv.getContext('2d'),W,H,dpr=Math.min(2,window.devicePixelRatio||1),pts=[],mouse={x:-9999,y:-9999,nx:0,ny:0},heroVisible=true;
+function size(){W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);var n=Math.round(Math.min(90,W*H/16000));pts=[];for(var i=0;i<n;i++)pts.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35})}
+size();window.addEventListener('resize',size);
+var phi=(1+Math.sqrt(5))/2,V=[[-1,phi,0],[1,phi,0],[-1,-phi,0],[1,-phi,0],[0,-1,phi],[0,1,phi],[0,-1,-phi],[0,1,-phi],[phi,0,-1],[phi,0,1],[-phi,0,-1],[-phi,0,1]],E=[];
+for(var a=0;a<12;a++)for(var b=a+1;b<12;b++){var dx=V[a][0]-V[b][0],dy=V[a][1]-V[b][1],dz=V[a][2]-V[b][2];if(Math.abs(Math.sqrt(dx*dx+dy*dy+dz*dz)-2)<.01)E.push([a,b])}
+var rotX=0,rotY=0,tX=0,tY=0;
+cv.parentElement.addEventListener('pointermove',function(e){var r=cv.getBoundingClientRect();mouse.x=e.clientX-r.left;mouse.y=e.clientY-r.top;mouse.nx=(mouse.x/W-.5);mouse.ny=(mouse.y/H-.5)});
+cv.parentElement.addEventListener('pointerleave',function(){mouse.x=mouse.y=-9999});
+new IntersectionObserver(function(en){heroVisible=en[0].isIntersecting}).observe(cv);
+function accent(){return getComputedStyle(doc).getPropertyValue('--accent').trim()||'#2ee6f6'}
+var acc=accent();new MutationObserver(function(){acc=accent()}).observe(doc,{attributes:true,attributeFilter:['data-theme']});
+function hexA(h,a){h=h.replace('#','');if(h.length===3)h=h.split('').map(function(c){return c+c}).join('');var n=parseInt(h,16);return 'rgba('+(n>>16&255)+','+(n>>8&255)+','+(n&255)+','+a+')'}
+var mobile=!fine;
+function draw(t){
+  requestAnimationFrame(draw);
+  if(!heroVisible)return;
+  ctx.clearRect(0,0,W,H);
+  var maxD=mobile?90:130;
+  for(var i=0;i<pts.length;i++){var p=pts[i];
+    if(!reduce){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
+      var mdx=p.x-mouse.x,mdy=p.y-mouse.y,md=Math.sqrt(mdx*mdx+mdy*mdy);if(md<140){p.x+=mdx/md*1.2;p.y+=mdy/md*1.2}}
+    for(var j=i+1;j<pts.length;j++){var q=pts[j],d=Math.hypot(p.x-q.x,p.y-q.y);if(d<maxD){ctx.strokeStyle=hexA(acc,(1-d/maxD)*.28);ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.stroke()}}
+    ctx.fillStyle=hexA(acc,.7);ctx.beginPath();ctx.arc(p.x,p.y,1.6,0,6.283);ctx.fill();
+  }
+  if(!mobile){
+    tY=(reduce?0:t*.00018)+mouse.nx*1.2;tX=(reduce?0:t*.00011)+mouse.ny*1.2;rotY+=(tY-rotY)*.05;rotX+=(tX-rotX)*.05;
+    var cx=W*.74,cy=H*.46,s=Math.min(W,H)*.17,cY=Math.cos(rotY),sY=Math.sin(rotY),cX=Math.cos(rotX),sX=Math.sin(rotX),P=[];
+    V.forEach(function(v){var x=v[0]*cY-v[2]*sY,z=v[0]*sY+v[2]*cY,y=v[1]*cX-z*sX;z=v[1]*sX+z*cX;var k=4/(4+z);P.push([cx+x*s*k,cy+y*s*k,z])});
+    ctx.lineWidth=1.3;E.forEach(function(e){var A=P[e[0]],B=P[e[1]],depth=(A[2]+B[2])/2;ctx.strokeStyle=hexA(acc,.25+(.6*(1-(depth+2)/4)));ctx.beginPath();ctx.moveTo(A[0],A[1]);ctx.lineTo(B[0],B[1]);ctx.stroke()});
+    P.forEach(function(p){ctx.fillStyle=hexA(acc,.9);ctx.beginPath();ctx.arc(p[0],p[1],2.4,0,6.283);ctx.fill()});
+  }
+}
+requestAnimationFrame(draw);
+
+/* scroll: progress, nav hide, marquee speed, timeline */
+var nav=document.getElementById('nav'),prog=document.getElementById('progress'),lastY=scrollY,lastT=performance.now(),track=document.querySelector('.marquee-track'),anim=track.getAnimations?track.getAnimations()[0]:null,boost=1;
+var tl=document.getElementById('timeline'),spine=document.getElementById('spineFill');
+function onScroll(){
+  var y=scrollY,max=document.documentElement.scrollHeight-innerHeight;
+  prog.style.transform='scaleX('+(max>0?y/max:0)+')';
+  if(y>lastY&&y>200)nav.style.transform='translate(-50%,-140%)';else nav.style.transform='translateX(-50%)';
+  var now=performance.now(),v=Math.abs(y-lastY)/Math.max(1,now-lastT);boost=Math.min(4,1+v*1.6);
+  lastY=y;lastT=now;
+  var r=tl.getBoundingClientRect(),p=Math.min(1,Math.max(0,(innerHeight*.7-r.top)/r.height));spine.style.transform='scaleY('+p+')';
+  aboutWords();
+}
+spine.style.transform='scaleY(0)';
+window.addEventListener('scroll',onScroll,{passive:true});
+if(anim&&!reduce){(function m(){var cur=anim.playbackRate;anim.playbackRate=cur+(boost-cur)*.08;boost+=(1-boost)*.05;requestAnimationFrame(m)})()}
+
+/* about: word by word */
+var about=document.getElementById('aboutText'),words=[];
+(function split(node){Array.prototype.slice.call(node.childNodes).forEach(function(n){
+  if(n.nodeType===3){var frag=document.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(function(w){if(!w)return;if(/^\s+$/.test(w)){frag.appendChild(document.createTextNode(w));return}var s=document.createElement('span');s.className='w';s.textContent=w;frag.appendChild(s);words.push(s)});node.replaceChild(frag,n)}
+  else if(n.nodeType===1)split(n)})})(about);
+function aboutWords(){if(reduce)return;var r=about.getBoundingClientRect(),p=(innerHeight*.85-r.top)/(r.height+innerHeight*.35);var k=Math.floor(Math.max(0,Math.min(1,p))*words.length*1.05);words.forEach(function(w,i){w.style.opacity=i<k?1:.16})}
+onScroll();
+
+/* reveal observers */
+var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.2,rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.sec-label,.role,.chart').forEach(function(el){io.observe(el)});
+
+/* tilt card */
+var tc=document.getElementById('tiltCard');
+if(fine&&!reduce){tc.parentElement.addEventListener('pointermove',function(e){var r=tc.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;tc.style.transform='rotateY('+(x*16)+'deg) rotateX('+(-y*16)+'deg)'});tc.parentElement.addEventListener('pointerleave',function(){tc.style.transform=''})}
+
+/* magnetic */
+if(fine&&!reduce){document.querySelectorAll('.magnet').forEach(function(b){b.style.transition='transform .5s cubic-bezier(.22,1,.36,1)';b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect(),x=e.clientX-r.left-r.width/2,y=e.clientY-r.top-r.height/2;b.style.transform='translate('+x*.3+'px,'+y*.35+'px)'});b.addEventListener('pointerleave',function(){b.style.transform=''})})}
+
+/* cursor */
+if(fine&&!reduce){var cur=document.getElementById('cursor');cur.style.display='grid';cur.innerHTML='<span></span>';doc.classList.add('has-cursor');var cx=innerWidth/2,cy=innerHeight/2,tx=cx,ty=cy;
+  window.addEventListener('pointermove',function(e){tx=e.clientX;ty=e.clientY});
+  (function c(){cx+=(tx-cx)*.22;cy+=(ty-cy)*.22;cur.style.transform='translate('+cx+'px,'+cy+'px)';requestAnimationFrame(c)})();
+  document.addEventListener('pointerover',function(e){var t=e.target.closest('a,button,[data-cursor],.tile');if(t){cur.classList.add('big');cur.firstChild.textContent=t.dataset.cursor||(t.classList.contains('tile')?'Flip':'Open')}else cur.classList.remove('big')});
+}
+
+/* modals */
+document.querySelectorAll('.proj').forEach(function(b){b.addEventListener('click',function(){var d=document.getElementById(b.dataset.modal);if(d&&d.showModal){d.showModal();d._from=b}})});
+document.querySelectorAll('dialog').forEach(function(d){d.querySelector('.dlg-close').addEventListener('click',function(){d.close()});d.addEventListener('click',function(e){if(e.target===d)d.close()});d.addEventListener('close',function(){if(d._from)d._from.focus()})});
+
+/* form */
+var form=document.getElementById('cform'),succ=document.getElementById('success');
+form.addEventListener('submit',function(e){e.preventDefault();if(!form.checkValidity()){form.reportValidity();return}
+  var n=form.name.value,em=form.email.value,m=form.message.value;
+  var href='mailto:jrroy.nh@gmail.com?subject='+encodeURIComponent('Hello from '+n)+'&body='+encodeURIComponent(m+'\n\n'+n+' ('+em+')');
+  window.location.href=href;succ.classList.add('show');setTimeout(function(){succ.classList.remove('show');form.reset()},4200)});
+
+/* clock + top */
+var clock=document.getElementById('clock'),cf=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit',second:'2-digit',timeZoneName:'short'});
+function tickClock(){clock.textContent=cf.format(new Date())}tickClock();setInterval(tickClock,1000);
+document.getElementById('toTop').addEventListener('click',function(){window.scrollTo({top:0,behavior:reduce?'auto':'smooth'})});
+})();
+</script>
+</body>
+</html>
